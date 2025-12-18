@@ -1,3 +1,10 @@
+
+### Los de la tarea ###
+*.zip
+documentos/documentos2.txt
+documentos/documentos1.txt
+uml/*.jpg
+
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
