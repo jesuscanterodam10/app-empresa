@@ -4,6 +4,6 @@ public class Main {
     public static void main(String[] args) {
         //TIP Pulsa <shortcut actionId="ShowIntentionActions"/> con tu cursor en el texto resaltado
         // para ver cómo IntelliJ IDEA sugiere corregirlo.
-        System.out.printf("Bienvenid@ a la aplicacion XXX!");
+        System.out.printf("Bienvenid@ a la aplicacion de Jesus Cantero !");
     }
 }

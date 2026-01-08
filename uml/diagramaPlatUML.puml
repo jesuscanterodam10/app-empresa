@@ -1,0 +1,39 @@
+@startuml
+!pragma layout smetana
+skinparam classAttributeIconSize 0
+
+class Persona {
+    - nombre: String
+    - edad: int
+    + mostrar(): void
+}
+
+class Empleado {
+    - sueldo_bruto: double
+    + mostrar(): void
+    + calcular_salario_neto(): void
+}
+
+class Cliente {
+    - telefono_de_contacto: String
+    + mostrar(): void
+}
+
+class Directivo {
+    - categoria: String
+    + mostrar(): void
+}
+
+class Empresa {
+    - nombre: String
+}
+
+' Relaciones
+Persona <|-- Empleado
+Persona <|-- Cliente
+Empleado <|-- Directivo
+Empresa "1" o-- "1..*" Empleado : empleados
+Empresa "1" o-- "0..*" Cliente : clientes
+Directivo "0..*" o-- "0..*" Empleado : subordinados
+
+@enduml
